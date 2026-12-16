@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.EP2" parent="Theme.Material3.DayNight.NoActionBar">
+    </style>
+
+    <style name="Theme.EP2" parent="Base.Theme.EP2" />
+
+    <!-- Estilo personalizado para el cuadro del menú de opciones (Popup Menu) -->
+    <style name="CustomPopupMenu" parent="ThemeOverlay.AppCompat.Dark">
+        <item name="android:colorBackground">@color/menu_popup_bg</item>
+        <item name="android:textColor">@color/menu_popup_text</item>
+    </style>
+</resources>
